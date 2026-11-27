@@ -4,9 +4,15 @@
 
 # Variables
 ## Create Variables
+```
 name="Cris"
-`echo $name` or better `echo ${name}`
-- using {} will tell bash where variable name ends. `echo $nameIT will fail but `echo ${name}IT` works.
+echo $name
+echo ${name}
+echo $nameIT
+echo ${name}IT
+```
+- Defining a variable uses no spaces, and then can be called by it's name using $. A variable changed in one place will update everywhere else it's called. Variable output can also be redefined further down a script if needed
+- Using {} will tell bash where variable name ends which allows you to append directly 
 
 ## Quoting Rules
 Most bash bugs come from wrongs quoting, which can also create security hoels
@@ -21,3 +27,4 @@ echo "Hello, $name"
 name="World"
 echo 'Hello, $name'
 ```
+- Nothing expands in single quotes and everything inside is literal text
