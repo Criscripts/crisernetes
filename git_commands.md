@@ -38,4 +38,3 @@ To work on existing open source projects you can use `git clone`. This is a tiny
 git clone https://github.com/octocat/Hello-World.git
 ```
 
-
