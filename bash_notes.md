@@ -42,4 +42,27 @@ echo $files
 echo "$files"
 ```
 - 1st output will expand, using the wildcard and searching for "file1.txt file2.txt" etc. 2nd output will search for "*.txt" literally
+- At the end of the day, you should always put your variables in double quotes
 
+## Command Substitution 
+```
+today=$(date +%Y-%m-%d)
+echo "Today is $today"
+```
+- Always use $() to capture command output into a variable. It's easier to read and can be nested
+
+```
+#!/bin/bash
+
+echo "Script name: $0"
+echo "First argument: $1"
+echo "All arguments: $@"
+echo "Number of arguments: $#"
+```
+| Variable | Meaning |
+| --- | --- |
+| $0 | Script name |
+| $1, $2, ... | Positional arguments |
+| $@ | All arguments (as separate words) - Use this | 
+| $* | All arguments (as single strings) - Avoid this | 
+| $# | Number of arguments | 
